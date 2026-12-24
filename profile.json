@@ -1,0 +1,29 @@
+{
+  "username": "abhishekgangwar2108",
+  "name": "Abhishek Gangwar",
+  "accent": "#d7ff3c",
+  "roles": ["Salesforce developer", "Apex & LWC", "Agentforce"],
+  "chips": ["@abhishekgangwar2108", "Trailhead Double Star Ranger"],
+  "headlines": [
+    "I build Salesforce CRM with Apex, LWC and Flows.",
+    "Shipped IbRealty, a custom Salesforce managed package.",
+    "Agentforce agents for real estate, pharmacy and electronics.",
+    "Trailhead Double Star Ranger: 214 badges, 11 superbadges."
+  ],
+  "about": "Software Engineer (Salesforce Developer) at Infrabyte Technology in Noida. I build Sales Cloud CRM solutions with Apex, Lightning Web Components and Flow Builder, set up Agentforce agents, and connect external services over REST APIs. I also build responsive web apps in React and TypeScript. B.Tech in Computer Science and Engineering, Shri Ram Murti Smarak College (2021-2025).",
+  "now": "working toward Salesforce Platform Developer I.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/abhishek-gangwar21", "url": "https://www.linkedin.com/in/abhishek-gangwar21/"},
+    {"kind": "trailhead", "label": "Trailhead", "handle": "Double Star Ranger", "url": "https://www.salesforce.com/trailblazer/abhishekgangwar21"},
+    {"kind": "website", "label": "Portfolio", "handle": "3D portfolio", "url": "https://abhishek-portfolio-six-theta.vercel.app"},
+    {"kind": "email", "label": "Email", "handle": "say hello", "url": "mailto:abhishekgangwar2108@gmail.com"}
+  ],
+  "work_subtitle": "Salesforce and web work",
+  "projects": [
+    {"repo": "IbRealty", "description": "Salesforce managed package that automates real-estate offers, approvals and deals.", "language": "Apex / LWC", "language_color": "#1797c0", "url": "https://www.linkedin.com/in/abhishek-gangwar21/", "cta": "on LinkedIn"},
+    {"repo": "Agentforce Industry Demos", "description": "Agentforce agents for real estate, pharmacy and electronics: leads, orders, cases.", "language": "Agentforce / Apex", "language_color": "#00a1e0", "url": "https://www.linkedin.com/in/abhishek-gangwar21/", "cta": "on LinkedIn"},
+    {"repo": "Ganpati Infrastructure CRM", "description": "Sales Cloud CRM for real estate: LWC modules, lead routing and deal approvals.", "language": "Sales Cloud / LWC", "language_color": "#1797c0", "url": "https://www.linkedin.com/in/abhishek-gangwar21/", "cta": "on LinkedIn"},
+    {"repo": "Abhishek-s-Portfolio", "description": "My 3D portfolio, built with React, Three.js and smooth GSAP animations.", "language": "TypeScript", "language_color": "#3178c6"}
+  ],
+  "tools": ["java", "js", "ts", "react", "nodejs", "py", "bootstrap", "sass", "vite", "git", "vscode", "postman"]
+}
